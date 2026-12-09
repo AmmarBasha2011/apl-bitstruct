@@ -1,20 +1,20 @@
 {
-  "name": "bitstruct",
-  "package": "bitstruct",
-  "version": "1.0.0",
-  "title": "مكتبة bitstruct — مكتبة bitstruct للغة APL للغة APL",
-  "description": "مكتبة bitstruct للغة APL. كلمات عربية للغة APL تلف حزمة bitstruct.",
-  "entry": "bitstruct_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bitstruct"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bitstruct"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bitstruct"
+ "name": "bitstruct",
+ "package": "bitstruct",
+ "version": "1.0.0",
+ "title": "مكتبة bitstruct للغة APL",
+ "description": "مكتبة bitstruct للغة APL. كلمات عربية للغة APL تلف حزمة bitstruct.",
+ "entry": "bitstruct_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bitstruct"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bitstruct"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bitstruct"
 }
